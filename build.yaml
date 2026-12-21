@@ -1,0 +1,10 @@
+# Build configuration for Lily58 with OLED displays
+# Compatible with SuperMini nRF52840 and nice!nano v2
+
+include:
+  - board: nice_nano_v2
+    shield: lily58_left
+    cmake-args: -DCONFIG_ZMK_KEYBOARD_NAME=\"Lily58\" -DCONFIG_ZMK_STUDIO=y
+  - board: nice_nano_v2
+    shield: lily58_right
+    cmake-args: -DCONFIG_ZMK_KEYBOARD_NAME=\"Lily58\" -DCONFIG_ZMK_STUDIO=y
